@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين - التكليف النهائي</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين</h1>
+      <p class="student-meta">
+        إعداد الطالب: يوسف سامح محمد محمد يونس | الرقم الجامعي: 2500288 | السيكشن: 182
+      </p>
+      <p>
+        بحث تطبيقي يستعرض دور أدوات الذكاء الاصطناعي التوليدي في تسريع كتابة الأكواد، وتحسين جودة البرمجيات، وتقليل الوقت المستغرق في اكتشاف الأخطاء وصيانة المشاريع البرمجية، مع مراعاة التحقق البشري والأمان.
+      </p>
+
+      <div class="actions-bar">
+        <button id="welcomeBtn" type="button">عرض رسالة الترحيب</button>
+        <button id="themeBtn" type="button" class="secondary-btn">تبديل نمط العرض</button>
+        <button id="toggleRefsBtn" type="button" class="secondary-btn">إظهار / إخفاء المراجع والتوصيات</button>
+      </div>
+
+      <div id="welcomeMessage" class="welcome-box" role="status" aria-live="polite"></div>
+    </header>
+
+    <section>
+      <h2>المحور الأول: مجالات استخدام الذكاء الاصطناعي التوليدي في تطوير البرمجيات</h2>
+      <p>
+        أصبحت النماذج اللغوية التوليدية جزءاً عملياً من بيئات التطوير الحديثة، حيث تساعد المطور في مراحل متعددة من دورة حياة البرمجيات:
+      </p>
+      <ul>
+        <li><strong>توليد الأكواد والنماذج الأولية:</strong> إنشاء هياكل الصفحات والواجهات والدوال المتكررة بسرعة.</li>
+        <li><strong>شرح الأكواد وإعادة الهيكلة:</strong> تبسيط المقاطع المعقدة وتحسين قابليتها للقراءة والصيانة.</li>
+        <li><strong>اكتشاف الأخطاء واختبارها:</strong> اقتراح أسباب الأخطاء البرمجية وكتابة حالات اختبار أولية.</li>
+        <li><strong>توثيق المشاريع:</strong> صياغة شروحات الوظائف والواجهات البرمجية وملفات التوثيق.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>المحور الثاني: مقارنة بين التطوير التقليدي والتطوير بمساعدة الذكاء الاصطناعي التوليدي</h2>
+      <p>
+        يوضح الجدول التالي أبرز الفروق العملية بين الاعتماد على التطوير التقليدي والدمج المنضبط لأدوات الذكاء الاصطناعي التوليدي:
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>معيار المقارنة</th>
+            <th>التطوير التقليدي</th>
+            <th>التطوير بمساعدة الذكاء الاصطناعي التوليدي</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>سرعة إنجاز المهام الروتينية</td>
+            <td>متوسطة إلى بطيئة في الأكواد التأسيسية</td>
+            <td>سريعة جداً في توليد القوالب والنماذج الأولية</td>
+          </tr>
+          <tr>
+            <td>البحث عن الحلول والأخطاء</td>
+            <td>يعتمد على البحث اليدوي ومطالعة الوثائق</td>
+            <td>يوفر تشخيصاً فورياً واقتراحات بديلة مباشرة</td>
+          </tr>
+          <tr>
+            <td>المراجعة والأمان</td>
+            <td>تعتمد على خبرة المطور ومراجعة الفريق</td>
+            <td>تتطلب مراجعة دقيقة للتأكد من الصحة والأمان وتجنب الثغرات</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <figure class="figure-box">
+        <img src="Gemini_Generated_Image.jpeg"/>
+      
+    </section>
+
+    <section id="refsSection" class="hidden-section">
+      <h2>المحور الثالث: التوصيات والمراجع</h2>
+      <p>
+        لتحقيق أقصى استفادة عملية دون الإضرار بجودة المنتج البرمجي، يُنصح بالالتزام بالخطوات التالية:
+      </p>
+      <ol>
+        <li>اختبار كل كود مُولَّد وتشغيله فعلياً قبل اعتماده في المشروع.</li>
+        <li>عدم مشاركة البيانات الحساسة أو المفاتيح السرية في المطالبات النصية.</li>
+        <li>الاحتفاظ بالفهم الأساسي للغة البرمجة والمنطق الهندسي للمشروع.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <p>التكليف النهائي (Final Task) — مقرر تطبيقات الإنترنت والمنصات الإلكترونية</p>
+    </footer>
+  </div>
+
+  <script>
+    const welcomeBtn = document.getElementById("welcomeBtn");
+    const welcomeMessage = document.getElementById("welcomeMessage");
+    const themeBtn = document.getElementById("themeBtn");
+    const toggleRefsBtn = document.getElementById("toggleRefsBtn");
+    const refsSection = document.getElementById("refsSection");
+
+    welcomeBtn.addEventListener("click", () => {
+      welcomeMessage.textContent =
+        "مرحباً بك في صفحة البحث حول (الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين) — إعداد: يوسف سامح محمد محمد يونس.";
+      welcomeMessage.classList.add("visible");
+    });
+
+    themeBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark-theme");
+    });
+
+    toggleRefsBtn.addEventListener("click", () => {
+      refsSection.classList.toggle("hidden-section");
+    });
+  </script>
+</body>
+</html>
